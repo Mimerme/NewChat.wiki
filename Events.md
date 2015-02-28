@@ -6,10 +6,19 @@ Disconnect - called when player leaves the io() [client -> server]
 
 Init - called when user connects to io and retrieves the parameters needed (eg. time, room list, version) [client -> server -> client]
 
-UserConnectionAttempt - called when user attempts to join room [client -> server] @param room
+UserConnectionAttempt - called when user attempts to join room [client -> server] @param room @throws UserConnectionFailed
 
 # **Room Events**
+
+User Join - called when user joins the room [client -> server] @function
+
 
 # **Exceptions**
 
 UserConnectionFailed - called when user fails to join a room [server -> client] @param failedReason
+
+# **Miscellaneous Functions**
+
+serverMessage(message, room) - sends server message to all connected room users
+
+sendChatMessage(message, room) - sends normal chat message to all connected room users
