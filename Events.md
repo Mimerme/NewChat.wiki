@@ -12,6 +12,9 @@ UserConnectionAttempt - called when user attempts to join room [client -> server
 
 User Join - called when user joins the room [client -> server] @function
 
+serverMessage - called when server emits a server message [server -> client]
+
+chatMessage - called when server emits a chatmessage [server -> client]
 
 # **Exceptions**
 
