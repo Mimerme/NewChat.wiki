@@ -14,7 +14,9 @@ User Join - called when user joins the room [client -> server] @function
 
 serverMessage - called when server emits a server message [server -> client]
 
-chatMessage - called when server emits a chatmessage [server -> client]
+chatMessage - called when server emits a chat message [server -> client]
+
+OnChatMessage - called when client emits a chat message [client-> server]
 
 # **Exceptions**
 
