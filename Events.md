@@ -29,3 +29,7 @@ UserConnectionFailed - called when user fails to join a room [server -> client] 
 serverMessage(message, room) - server sends server message to all connected room users
 
 sendChatMessage(message, room) - server sends normal chat message to all connected room users
+
+createRoom(name) - create a room name and add it to the list
+
+getTimeStamp() - get a properly formated timestamp for chat messages
