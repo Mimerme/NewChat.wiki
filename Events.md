@@ -20,6 +20,8 @@ OnChatMessage - called when client emits a chat message [client-> server]
 
 User Leave - called when the server detects that the client leaves the server [server -> clients]
 
+canRenew - called when all the room can be renewed [server -> clients]
+
 # **Exceptions**
 
 UserConnectionFailed - called when user fails to join a room [server -> client] @param failedReason
