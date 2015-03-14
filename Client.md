@@ -2,7 +2,7 @@
 The client interacts with the server by sending and recieving events and displaying them to the user.
 
 ### Parameters
-_createRoom _ - create a room, if the room exists then this parameter is ignored [function]
+__createRoom __ - create a room, if the room exists then this parameter is ignored [function]
 
 _addUser _ - adds a user on connection, or when the initial user list is retrieved [function]
 
